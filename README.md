@@ -4,6 +4,8 @@ emotion detection song recommendation system
 This project develops a song recommendation system that leverages emotion detection to suggest music tailored to the user's current emotional state. By analyzing text input (like lyrics or user moods) and identifying emotions, the system recommends songs that resonate with the detected feelings.
 CMD run - streamlit run music.py
 
+##Make sure to download python 3.10 in your system to download the requirements.
+
 ## Features
 - Collects emotion data
 - Trains a machine learning model
@@ -57,3 +59,4 @@ CMD run - streamlit run music.py
 
 ## Contributing
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+
